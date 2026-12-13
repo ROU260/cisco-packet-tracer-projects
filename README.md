@@ -2,7 +2,7 @@
 
 1. Basic settings to all devices + SSH on the routers and (layer3) switches.
 
-2. VLANs assignment + all access and trunk ports.
+2. VLANs (for Data & Voice) assignment + all access and trunk ports.
 
 3. Switchport security to all switches; except multilayer (layer3) switches.
 
@@ -18,4 +18,12 @@
 
 9. Wireless network configurations.
 
-10. Verifying and testing configurations.
+10. Telephony service configuration.
+
+11. Standard ACL for SSH.
+
+12. Port Address Translation (PAT) + Access Control List (ACL)
+
+13. Site-to-site ipsec VPN + ACL
+
+15. Verifying and testing configurations.
